@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Dog Online Image Exporter
 // @namespace    http://tampermonkey.net/
-// @version      1.0.0
+// @version      1.0.1
 // @description  Export dogs from Dog Online as images!
 // @author       espimyte
 // @match        https://*.dogonline.net/*
@@ -130,7 +130,7 @@
                 GM_unregisterMenuCommand(save_command_id)
             }
             if (copy_command_id) {
-                GM_registerMenuCommand(copy_command_id)
+                GM_unregisterMenuCommand(copy_command_id)
             }
             getDogImage()
         }
