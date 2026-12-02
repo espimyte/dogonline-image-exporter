@@ -8,6 +8,10 @@
 // @icon         https://dogonline.net/img/items/transform/item_nametag.png
 // @grant        GM_registerMenuCommand
 // @grant        GM_unregisterMenuCommand
+// @updateURL    https://raw.githubusercontent.com/espimyte/dogonline-image-exporter/refs/heads/main/dogonline-image-exporter.js
+// @downloadURL  https://raw.githubusercontent.com/espimyte/dogonline-image-exporter/refs/heads/main/dogonline-image-exporter.js
+// @homepage     https://github.com/espimyte/dogonline-image-exporter
+// @homepageURL  https://github.com/espimyte/dogonline-image-exporter
 // @run-at       document-body
 // ==/UserScript==
 
