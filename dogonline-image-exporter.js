@@ -4,7 +4,7 @@
 // @version      1.0.0
 // @description  Export dogs from Dog Online as images!
 // @author       espimyte
-// @match        https://*.dogonline.net/dog/*
+// @match        https://*.dogonline.net/*
 // @icon         https://dogonline.net/img/items/transform/item_nametag.png
 // @grant        GM_registerMenuCommand
 // @grant        GM_unregisterMenuCommand
