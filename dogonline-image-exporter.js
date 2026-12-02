@@ -27,25 +27,6 @@
         return json
     }
 
-    function waitForElement(selector) {
-        return new Promise(resolve => {
-            const result = document.querySelector(selector)
-            if (result) {
-                return resolve(result)
-            }
-
-            const observer = new MutationObserver(mutations => {
-                const observerResult = document.querySelector(selector)
-                if (observerResult) {
-                    observer.disconnect()
-                    resolve(observerResult)
-                }
-            })
-
-            observer.observe(document.body, { childList:true, subtree: true})
-        })
-    }
-
     function waitForImageLoad(img) {
         return new Promise(resolve => {
             img.onload = function() {
@@ -65,21 +46,6 @@
         canvas.toBlob(function(blob) {
             navigator.clipboard.write([new ClipboardItem({'image/png': blob})])
         }, 'image/png', 1)
-    }
-
-    function createButton(text) {
-        const button = document.createElement("button")
-        button.innerText = text
-        button.style.color = `white`;
-        button.style.width = "100%"
-        button.style.backgroundColor = `#1bbc66`
-        button.style.border = `3px solid #11a255`
-        button.style.borderRadius = '12px'
-        button.style.fontFamily = `inherit`
-        button.style.padding = `0 20px`
-        button.style.fontSize = `24px`
-        button.style.minHeight = `45px`
-        return button
     }
 
     async function drawDogToCanvas(layers) {
@@ -160,6 +126,12 @@
     const observer = new MutationObserver(() => {
         if (window.location.href !== previousUrl) {
             previousUrl = window.location.href;
+            if (save_command_id) {
+                GM_unregisterMenuCommand(save_command_id)
+            }
+            if (copy_command_id) {
+                GM_registerMenuCommand(copy_command_id)
+            }
             getDogImage()
         }
     });
