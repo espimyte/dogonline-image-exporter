@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         Dog Online Image Exporter
 // @namespace    http://tampermonkey.net/
-// @version      1.0.1
+// @version      1.0.2
 // @description  Export dogs from Dog Online as images!
 // @author       espimyte
+// @license      MIT
 // @match        https://*.dogonline.net/*
 // @icon         https://dogonline.net/img/items/transform/item_nametag.png
 // @grant        GM_registerMenuCommand
