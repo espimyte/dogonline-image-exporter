@@ -1,4 +1,4 @@
-# Dog Online Image Exporter
+# 🐕 Dog Online Image Exporter 🖼️
 
 Adds a right click option to easily save/copy images of dogs on [dogonline.net](https://dogonline.net/)!
 
