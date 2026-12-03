@@ -2,6 +2,8 @@
 
 Adds a right click option to easily save/copy images of dogs on [dogonline.net](https://dogonline.net/)!
 
+<img width="970" height="404" alt="image" src="https://github.com/user-attachments/assets/cedf9540-f19b-4514-be53-650d61915257" />
+
 ## Installation
 
 ### Greasyfork
