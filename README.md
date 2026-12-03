@@ -31,25 +31,9 @@ You can install the script through Greasyfork [here](https://greasyfork.org/en/s
 6. Done!
 
 ## Usage
+Right click the dog you want to export, then click either `Save Dog Image` or `Copy Dog Image` to save/copy the dog image!
 
-1. Visit the page of the dog you want to export.
-
-   <img width="808" height="696" alt="image" src="https://github.com/user-attachments/assets/0f87c87f-f44c-419b-8e77-1c4d41288de0" />
-
-2. Right click anywhere on the page.
-
-   <img width="796" height="549" alt="image" src="https://github.com/user-attachments/assets/a6c39f26-c7bd-4fb4-8cfe-be7a81360eb1" />
-
-3. Click `Save Dog Image` or `Copy Dog Image`. (If the context menus don't show up, you may need to wait a moment or refresh the page.)
-4. Done!
+<img width="623" height="509" alt="firefox_YmljD5G8o5" src="https://github.com/user-attachments/assets/05631b15-0dc8-41cc-8f5e-88198b321fc5" />
 
 ## To-Do
-
-- [ ] Allow exporting of dog images from anywhere dogs are rendered and not specific to dog pages
 - [ ] Export animated GIFs of dogs with animated parts
-- [ ] Improve user experience by having save/copy buttons work right away without waiting for image to be fully exported behind the scenes
-
-## Disclaimer
-
-Tested with Firefox for Windows on desktop.  
-Should work with other browsers/operating systems but if you're having trouble and you're using a different browser, try using Firefox.
