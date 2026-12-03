@@ -6,13 +6,8 @@ Adds a right click option to easily save/copy images of dogs on [dogonline.net](
 
 ## Installation
 
-### Greasyfork
-
-You can install the script through Greasyfork [here](https://greasyfork.org/en/scripts/608711-dog-online-image-exporter).
-
-### Tampermonkey
-
-See the [Tampermonkey guide](/TAMPERMONKEY_GUIDE.md).
+- [Via Greasyfork](https://greasyfork.org/en/scripts/608711-dog-online-image-exporter) (Recommended)
+- [Via Tampermonkey](/TAMPERMONKEY_GUIDE.md)
 
 ## Usage
 
