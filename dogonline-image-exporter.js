@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Dog Online Image Exporter
 // @namespace    http://tampermonkey.net/
-// @version      2.0.0
+// @version      2.0.1
 // @description  Export dogs from Dog Online as images!
 // @author       espimyte
 // @license      MIT
