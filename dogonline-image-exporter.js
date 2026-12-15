@@ -168,7 +168,7 @@
                 layer.obj = image
                 layer.image = image.src
                 layer.origin = {"x": parseInt(parentDiv.style.left), "y": parseInt(parentDiv.style.top)}
-                layer.zIndex = parentDiv.style.zIndex
+                layer.zIndex = parseInt(parentDiv.style.zIndex)
                 layers.push(layer)
             })
 
